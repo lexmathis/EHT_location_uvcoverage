@@ -84,7 +84,7 @@ footer{padding:0 22px 22px;color:var(--mute);font-size:12px;max-width:1000px}
 
 <header>
   <h1>Where should the next EHT telescope go?</h1>
-  <p class="sub">Every 1° land cell on Earth is scored by how much a new 230&nbsp;GHz station there would improve the Event Horizon Telescope's uv-plane coverage. Pick a black hole, narrow by region, and set how big an improvement you want. The base grid shows geometric uv improvement. Weather-qualified markers show sites that also pass your MERRA-2 PWV, LWP, and elevation cutoffs.</p>
+  <p class="sub">Every 1° land cell on Earth is scored by how much a new 230&nbsp;GHz station there would improve the Event Horizon Telescope's uv-plane coverage. Pick a black hole, narrow by region, and set how big an improvement you want. The base grid shows geometric uv improvement. Weather-qualified markers show sites that also pass MERRA-2 PWV, LWP, and elevation cutoffs.</p>
 </header>
 
 <div class="wrap">
@@ -156,12 +156,12 @@ footer{padding:0 22px 22px;color:var(--mute);font-size:12px;max-width:1000px}
           <div class="drop" id="drop">Drop a CSV or JSON here, or <label class="btnlike">choose a file<input type="file" id="ovfile" accept=".csv,.json,.txt,.tsv" hidden></label></div>
           <div class="small" id="ovstatus"></div>
           <div class="row" style="margin-top:8px"><button id="ovreset" type="button">Reset to notebook results</button><button id="ovtpl" type="button">Copy CSV template</button></div>
-          <p class="small">Default markers are loaded from your supplied CSV. They pass all three suitable cuts: elevation ≥ 2,000 m, PWV ≤ 5 mm, and LWP ≤ 10 µm. Your notebook also defines stricter prime cuts of PWV ≤ 0.5 mm and LWP ≤ 5 µm. The CSV score is the uv-coverage gain at each qualifying site, expressed as a fraction (for example, 0.164 = 16.4%); weather is a pass/fail filter, not a continuous weighting in the score. You can still upload another CSV with <code>lat,lon,source,score</code> columns; source must be <code>M87</code> or <code>SgrA</code>. The file stays in your browser.</p>
+          <p class="small">Default markers are loaded from your supplied CSV. They pass all three suitable cuts: elevation ≥ 2,000 m, PWV ≤ 5 mm, and LWP ≤ 10 µm. For interest in stricter cutoffs, prime weather locations would have cuts of PWV ≤ 0.5 mm and LWP ≤ 5 µm. The CSV score is the uv-coverage gain at each qualifying site, expressed as a fraction (for example, 0.164 = 16.4%); weather is a pass/fail filter, not a continuous weighting in the score. Upload another CSV with <code>lat,lon,source,score</code> columns; source must be <code>M87</code> or <code>SgrA</code>. The file stays in your browser.</p>
         </div>
         <div>
           <div class="tbl" style="max-height:330px"><table><thead><tr><th></th><th>Your site</th><th style="text-align:right">uv gain (weather-qualified)</th><th style="text-align:right">Geometric gain</th><th style="text-align:right">Geometric rank</th></tr></thead><tbody id="ovrows"></tbody></table></div>
           <div class="small" id="ovnote" style="margin-top:6px"></div>
-          <p class="small" style="margin:6px 0 0">uv gain (weather-qualified) is your notebook score, calculated only for locations passing the MERRA-2 and elevation restrictions. The weather fields are averaged over March and April in 2020–2025. Geometric gain and rank are this website's independent uv-only score for the containing 1° cell. They are different calculations and need not agree. Click a row or teal marker to inspect the site's uv plane.</p>
+          <p class="small" style="margin:6px 0 0">uv gain (weather-qualified) is your notebook score, calculated only for locations passing the MERRA-2 and elevation restrictions. The weather fields are averaged over March and April in 2011–2025. Geometric gain and rank are this website's independent uv-only score for the containing 1° cell. They are different calculations and need not agree. Click a row or teal marker to inspect the site's uv plane.</p>
         </div>
       </div>
     </section>
